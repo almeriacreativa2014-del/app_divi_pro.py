@@ -76,8 +76,7 @@ class DiviGeneratorPro:
   self.url_hero.pack(fill=tk.X,pady=(0,12),ipady=6)
   for i in range(1,7):
    ttk.Label(f,text=f"Imagen {i}:").pack(anchor="w",pady=(0,2))
-   e=tk.Entry(f,font=("Consolas",10),bg="#2
-d2d2d",fg="#ffffff",insertbackground="white",relief="flat");e.pack(fill=tk.X,pady=(0,8),ipady=5);self.entries_imagenes[str(i)]=e
+  e=tk.Entry(f,font=("Consolas",10),bg="#2d2d2d",fg="#ffffff",insertbackground="white",relief="flat");e.pack(fill=tk.X,pady=(0,8),ipady=5);self.entries_imagenes[str(i)]=e
  def setup_tab_contenido(self):
   f=ttk.Frame(self.tab_contenido,padding=20);f.pack(fill=tk.BOTH,expand=True)
   ttk.Label(f,text="Texto Estructurado",font=("Segoe UI",12,"bold")).pack(anchor="w",pady=(0,5))
